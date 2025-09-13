@@ -168,13 +168,14 @@ See [./example](./example/).
 ### Backend
 
 Your application needs to export a class that extends either the `Relay`
-class or the `WithStorage ` class.
+class or the `WithStorage` class.
 
 See [./example_backend](./example_backend/).
 
 ```js
 import type * as Party from 'partykit/server'
-import { WithStorage } from '@substrate-system/mergeparty/server/relay'
+import { WithStorage } from '@substrate-system/mergeparty/server/storage'
+// import { Relay } from '@substrate-system/mergeparty/server/relay'
 import { CORS } from '@substrate-system/server'
 
 export default class StorageExample
