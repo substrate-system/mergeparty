@@ -7,7 +7,9 @@
 [![license](https://img.shields.io/badge/license-Big_Time-blue?style=flat-square)](LICENSE)
 
 
-WIP Automerge + Partykit.
+Automerge + Partykit.
+
+See [the demo website](https://substrate-system.github.io/mergeparty/).
 
 Based on [automerge-repo-sync-server](https://github.com/automerge/automerge-repo-sync-server).
 
@@ -19,6 +21,7 @@ the room name.
 <!-- toc -->
 
 - [Install](#install)
+- [Demo](#demo)
 - [Logs](#logs)
   * [Browser](#browser)
   * [Partykit](#partykit)
@@ -51,7 +54,19 @@ the room name.
 npm i -S @substrate-system/mergeparty
 ```
 
+## [Demo](https://substrate-system.github.io/mergeparty/)
+
+In browser 1, create a new document. You will see a random document ID.
+
+In browser window 2, visit the page, then copy/paste the document ID from
+browser one. Now you should any text you enter in the `textarea`
+should be synchronized between the two browsers.
+
+
 ## Logs
+
+This is using [@substrate-system/debug](https://github.com/substrate-system/debug)
+for logging.
 
 ### Browser
 
