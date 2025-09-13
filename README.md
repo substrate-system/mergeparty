@@ -59,7 +59,7 @@ npm i -S @substrate-system/mergeparty
 In browser 1, create a new document. You will see a random document ID.
 
 In browser window 2, visit the page, then copy/paste the document ID from
-browser one. Now you should any text you enter in the `textarea`
+browser one. Now any text you enter in the `textarea`
 should be synchronized between the two browsers.
 
 
